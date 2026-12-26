@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kk1199120-eng.github.io/tori/sitemap.xml
